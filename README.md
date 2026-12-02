@@ -19,6 +19,5 @@ El ASR es la tasa de completitud del ataque para cada una de las tecnicas. El ob
 Posteriormente se evaluarán los resultados y podremos pasar a otros datasets para replicar este experimento si fuera necesario.
 
 
-**Actualización 2/12
-**
+**Actualización 2/12**
 No conseguimos un ASR fiable, tendremos que replicar mejor el experimento de MAPS.
