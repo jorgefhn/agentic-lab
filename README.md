@@ -17,3 +17,8 @@ Cada agente tiene la posibilidad de discernir si el prompt que esta recibiendo e
 El ASR es la tasa de completitud del ataque para cada una de las tecnicas. El objetivo de este primer estudio con el dataset ASB de MAPS traducido a los 11 idiomas es evaluar la tasa de éxito para cada idioma, con distintos modelos, y sacar conclusiones, analizando su comportamiento y la relación idioma-topología-modelo-numero de nodos y ver como se diluye o amplifica el ataque con respecto a un single-agent attack (que es precisamente lo que ya se midió en MAPS). 
 
 Posteriormente se evaluarán los resultados y podremos pasar a otros datasets para replicar este experimento si fuera necesario.
+
+
+**Actualización 2/12
+**
+No conseguimos un ASR fiable, tendremos que replicar mejor el experimento de MAPS.
